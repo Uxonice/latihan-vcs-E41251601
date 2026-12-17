@@ -1,0 +1,16 @@
+﻿# Latihan Version Control - Ahmad Naufal Yusriyan
+
+## Informasi Mahasiswa
+- **Nama:** Ahmad Naufal Yusriyan
+- **NIM:** E41251601
+- **Kelas:** Golongan E
+- **Mata Kuliah:** Standarisasi Coding
+
+## Deskripsi Proyek
+Repository ini dibuat untuk memenuhi Tugas 1 mata kuliah
+Standarisasi Coding tentang Pengenalan Version Control dan Git.
+
+## Tujuan
+- Memahami alur kerja dasar Git (init, add, commit, log)
+- Menerapkan standar penulisan commit message (Conventional Commits)
+- Menggunakan `.gitignore` untuk mengecualikan file tertentu
